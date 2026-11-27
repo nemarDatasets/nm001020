@@ -1,0 +1,10 @@
+{
+  "TaskName": "hv",
+  "SamplingFrequency": 50.0,
+  "NIRSChannelCount": 0,
+  "NIRSSourceOptodeCount": 1,
+  "NIRSDetectorOptodeCount": 1,
+  "RecordingDuration": 1789.0,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 1
+}

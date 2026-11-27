@@ -1,0 +1,24 @@
+{
+  "Name": "cerebral oxygenation and cerebral hemoglobin concentration in children with cerebral malaria, uncomplicated malaria, and healthy children",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Ackerman, Hans"
+  ],
+  "EthicsApprovals": [
+    "Study participants were enrolled on clinical protocol DMID 07–0055 entitled “Clinicopathological, magnetic resonance and electrophysiological correlates of cerebral malaria” approved by the Ethics Committee of Malawi College of Medicine and the Biomedical and Health Institutional Review Board of Michigan State University. The principles of the Declaration of Helsinki were upheld throughout this study and the clinical research activities were conducted in accordance with local regulations as well as US federal regulations. (pmc_html:PMC13639935 (doi:10.1126/scitranslmed.adh4293))"
+  ],
+  "ReferencesAndLinks": [
+    "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JQDBIM",
+    "https://doi.org/10.1126/scitranslmed.adh4293"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JQDBIM",
+      "DOI": "doi:10.7910/dvn/jqdbim"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

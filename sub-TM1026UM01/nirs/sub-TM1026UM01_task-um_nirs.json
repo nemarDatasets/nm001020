@@ -1,0 +1,10 @@
+{
+  "TaskName": "um",
+  "SamplingFrequency": 25.0,
+  "NIRSChannelCount": 0,
+  "NIRSSourceOptodeCount": 1,
+  "NIRSDetectorOptodeCount": 1,
+  "RecordingDuration": 197.8,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 1
+}
