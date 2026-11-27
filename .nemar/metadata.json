@@ -1,0 +1,75 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Ackerman, Hans": {
+      "orcid": "0000-0003-4940-3305",
+      "affiliations": [
+        {
+          "name": "National Institutes of Health (NIH)"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/dvn/jqdbim",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1126/scitranslmed.adh4293",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001020",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001020",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "cerebral oxygenation and cerebral hemoglobin concentration in children with cerebral malaria, uncomplicated malaria, and healthy children",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "202 MB (97 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) measurements of cerebral oxygenation and cerebral hemoglobin concentration in children with cerebral malaria, children with uncomplicated malaria, and healthy children. Data were collected in Malawi under a clinical protocol studying clinicopathological, magnetic resonance, and electrophysiological correlates of cerebral malaria. It is provided in BIDS format and was originally released via Harvard Dataverse.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "cerebral malaria"
+    },
+    {
+      "term": "cerebral oxygenation"
+    },
+    {
+      "term": "hemoglobin concentration"
+    },
+    {
+      "term": "pediatric"
+    },
+    {
+      "term": "Malawi"
+    }
+  ],
+  "source_hash": "e24ce105411fcba8f98c45da8a80de39fa465d140e394d9a333da2fc78019e0b"
+}
