@@ -1,14 +1,15 @@
 {
   "Name": "cerebral oxygenation and cerebral hemoglobin concentration in children with cerebral malaria, uncomplicated malaria, and healthy children",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC0-1.0",
   "Version": "1.0.0",
   "Authors": [
     "Ackerman, Hans"
   ],
   "EthicsApprovals": [
-    "Study participants were enrolled on clinical protocol DMID 07–0055 entitled “Clinicopathological, magnetic resonance and electrophysiological correlates of cerebral malaria” approved by the Ethics Committee of Malawi College of Medicine and the Biomedical and Health Institutional Review Board of Michigan State University. The principles of the Declaration of Helsinki were upheld throughout this study and the clinical research activities were conducted in accordance with local regulations as well as US federal regulations. (pmc_html:PMC13639935 (doi:10.1126/scitranslmed.adh4293))"
+    "Study participants were enrolled on clinical protocol DMID 07-0055 entitled \"Clinicopathological, magnetic resonance and electrophysiological correlates of cerebral malaria\" approved by the Ethics Committee of Malawi College of Medicine and the Biomedical and Health Institutional Review Board of Michigan State University. (Smith et al. 2023, Sci Transl Med, doi:10.1126/scitranslmed.adh4293, Methods; PMC13639935)",
+    "Written informed consent was conducted by trained Malawian clinical research nurses using the first language of the participant and their family. The principles of the Declaration of Helsinki were upheld throughout this study and the clinical research activities were conducted in accordance with local regulations as well as US federal regulations. (same paper, Methods)"
   ],
   "ReferencesAndLinks": [
     "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/JQDBIM",
@@ -20,5 +21,15 @@
       "DOI": "doi:10.7910/dvn/jqdbim"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the Harvard Dataverse release (doi:10.7910/DVN/JQDBIM) and the associated paper (doi:10.1126/scitranslmed.adh4293).",
+  "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "Device-computed tissue hemoglobin concentration, as released in the Dataverse folder raw_signal_segments/brain (Hb_tot and Hb_oxy text files); this copy converts the released segments, not light intensities. From the paper (doi:10.1126/scitranslmed.adh4293, Methods): 'Measurements were obtained using a NIRS ISS Oxiplex system (ISS, Champaign, Illinois) with one probe placed on the forehead and one probe placed over the gastrocnemius-soleus muscles of the lower leg. Each probe used a single detector and eight light emitters spaced 2.0, 2.5, 3.0, and 3.5 cm from the detector at wavelengths of 690 nm and 830 nm. This instrument used frequency-domain multi-distance spectroscopy to continuously measure light scattering and light absorption at both wavelengths to determine the concentrations of oxyhemoglobin and deoxyhemoglobin in tissue using the modified Beer-Lambert law. Data were acquired at a rate of 50 Hz for 30 minutes. Tissue hemoglobin concentration (Hb tot, uM) was calculated as the sum of oxyhemoglobin and deoxyhemoglobin concentrations; tissue hemoglobin oxygen saturation (Hb oxy, %) was calculated as the oxyhemoglobin concentration divided by total hemoglobin concentration and multiplied by 100%.' and 'NIRS signals were processed by finding the longest segment of at least 200 seconds with variance less than 10000.'"
+    },
+    {
+      "Name": "nemar-digestion-framework fNIRS converter",
+      "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for a NEMAR BIDS release; no signal processing added."
+    }
+  ]
 }

@@ -1,2 +1,6 @@
+1.0.1 2026-11-28
+  - DatasetType set to derivative: the release holds device-computed hemoglobin concentration in depositor-selected segments; the paper's description is quoted in GeneratedBy and README.
+  - EthicsApprovals: the two quoted passages are now separate entries, each verbatim (they had been joined, skipping the sentences between them).
+  - README rewritten from the source; task labels explained as clinical groups; placeholder channel label and the basis of the unit documented.
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC0-1.0, verified ethics, privacy-sanitized).
