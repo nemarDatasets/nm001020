@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "cerebral oxygenation and cerebral hemoglobin concentration in children with cerebral malaria, uncomplicated malaria, and healthy children",
-  "description": "This dataset provides near-infrared spectroscopy (NIRS) measurements of cerebral total hemoglobin concentration and hemoglobin oxygen saturation from 97 Malawian children: 42 with cerebral malaria, 27 with uncomplicated malaria, and 28 healthy children. Forehead recordings were made with a frequency-domain tissue oximeter. This BIDS-NIRS (SNIRF) derivative holds one depositor-selected segment of device-computed concentrations per child, not raw light intensities.",
+  "description": "This dataset provides near-infrared spectroscopy recordings of cerebral (forehead) total tissue hemoglobin concentration and hemoglobin oxygen saturation from 97 children with cerebral malaria, uncomplicated malaria, and healthy controls. Values were computed by a frequency-domain tissue oximeter and cut into one segment per child. This is a BIDS-NIRS (SNIRF) derivative copy of a public Harvard Dataverse release.",
+  "methods_description": "Measurements used an ISS Oxiplex frequency-domain multi-distance NIRS system with a forehead probe (one detector, eight emitters at 2.0-3.5 cm separations, 690 and 830 nm), sampled at 50 Hz for 30 minutes. Total hemoglobin and oxygen saturation were derived with the modified Beer-Lambert law. The longest segment of at least 200 s with variance below 10000 was selected.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,7 +21,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Near-infrared spectroscopy"
     },
     {
       "term": "Malaria, Cerebral",
@@ -61,6 +62,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "NIH"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
@@ -75,11 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Recordings used an ISS Oxiplex frequency-domain multi-distance NIRS system with a forehead probe. The probe had one detector and eight emitters at 2.0-3.5 cm separations, with wavelengths of 690 and 830 nm. Data were acquired at 50 Hz for 30 minutes. Total hemoglobin and oxygen saturation were computed with the modified Beer-Lambert law. The longest segment of at least 200 s with variance below 10000 was selected for each child.",
-  "funding_references": [
-    {
-      "funder_name": "NIH"
-    }
-  ],
-  "source_hash": "4e9c5ac28917bcfaf3c0d81d419582bf13c9e6d8f0bc634bd31752f355873316"
+  "source_hash": "e59ba649e62cfede74ce82e36914b1de897b0e9e0a6c9e8c3ee27a6f12f9230e"
 }
