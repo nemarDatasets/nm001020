@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "cerebral oxygenation and cerebral hemoglobin concentration in children with cerebral malaria, uncomplicated malaria, and healthy children",
-  "description": "This dataset provides near-infrared spectroscopy recordings of cerebral (forehead) total tissue hemoglobin concentration and hemoglobin oxygen saturation from 97 children with cerebral malaria, uncomplicated malaria, and healthy controls. Values were computed by a frequency-domain tissue oximeter and cut into one segment per child. This is a BIDS-NIRS (SNIRF) derivative copy of a public Harvard Dataverse release.",
-  "methods_description": "Measurements used an ISS Oxiplex frequency-domain multi-distance NIRS system with a forehead probe (one detector, eight emitters at 2.0-3.5 cm separations, 690 and 830 nm), sampled at 50 Hz for 30 minutes. Total hemoglobin and oxygen saturation were derived with the modified Beer-Lambert law. The longest segment of at least 200 s with variance below 10000 was selected.",
+  "description": "This dataset provides near-infrared spectroscopy measurements of cerebral total hemoglobin concentration and hemoglobin oxygen saturation from the forehead of 97 children with cerebral malaria, uncomplicated malaria, and healthy controls. Data were recorded with a frequency-domain tissue oximeter in Malawi, and one selected segment per child is provided. This is a BIDS-NIRS (SNIRF) derivative copy of a public Harvard Dataverse release.",
+  "methods_description": "Measurements used an ISS Oxiplex frequency-domain NIRS system with a forehead probe (one detector, eight emitters at 2.0-3.5 cm separations, 690 and 830 nm), sampled at 50 Hz for 30 minutes. Total hemoglobin and oxygen saturation were computed using the modified Beer-Lambert law, and the longest segment of at least 200 s with low variance was selected per child.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,9 +21,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "Near-infrared spectroscopy"
-    },
-    {
       "term": "Malaria, Cerebral",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D016779"
@@ -32,6 +29,9 @@
       "term": "Hemoglobins",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
+    },
+    {
+      "term": "Near-infrared spectroscopy"
     },
     {
       "term": "cerebral oxygenation"
@@ -73,13 +73,14 @@
     "nirs"
   ],
   "sizes": [
-    "202 MB (97 files)"
+    "405 MB (193 files)"
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e59ba649e62cfede74ce82e36914b1de897b0e9e0a6c9e8c3ee27a6f12f9230e"
+  "source_hash": "630218245f68d644e779f7aac1be7a359148a87cd54befead28c6b40a1fc41f9"
 }
