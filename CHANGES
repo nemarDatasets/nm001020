@@ -1,3 +1,6 @@
+1.0.3 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.2 2026-11-28
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
